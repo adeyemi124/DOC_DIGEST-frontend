@@ -19,7 +19,7 @@ export const HeroSection = () => {
 
         
         <p className="text-xl text-muted-foreground mb-12 leading-relaxed">
-          Paste any documentation link, upload text, or ask questions. 
+          Learn a new language in a structured and simplified format, upload text from documentations, or ask questions. 
           Get AI-powered summaries, step-by-step guides, and practical code examples instantly.
         </p>
         
